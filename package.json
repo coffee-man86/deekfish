@@ -1,0 +1,26 @@
+{
+  "name": "pi-dsh-magic",
+  "version": "0.1.0",
+  "description": "DeepSeek V4 魔法提示词 for pi: first-turn minimal-prompt anchor triggers we-need CoT, then restores standard prompt so skills keep working. 一键复现 DSH 极简模式思维链。",
+  "keywords": [
+    "pi-package",
+    "deepseek",
+    "dsh",
+    "magic-prompt",
+    "cot",
+    "coding-agent"
+  ],
+  "license": "MIT",
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  }
+}
